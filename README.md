@@ -2,7 +2,7 @@
 
 The source for my personal developer portfolio, published with GitHub Pages:
 
-**Live site:** [saiveeramalla09.github.io/Portfolio](https://saiveeramalla09.github.io/Portfolio/)
+**Live site:** [saiveeramalla09.github.io/Portfolio](portfolio-i8nvx060c-saiveeramalla09s-projects.vercel.app)
 
 The site is built with semantic HTML, responsive CSS, and vanilla JavaScript. It
 shares my background, selected projects, technical interests, and contact links.
